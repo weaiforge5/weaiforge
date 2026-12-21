@@ -32,13 +32,14 @@ export const routes = [
         '@type': 'Organization',
         ...org,
         name: 'WeAIForge',
+        alternateName: ['weaiforge', 'We AI Forge', 'WeAI Forge', 'weaiforge.com'],
         url: `${origin}/`,
         logo: `${origin}/favicon.png`,
         email: 'info@weaiforge.com',
         sameAs: ['https://www.linkedin.com/in/weaiforge/', 'https://www.instagram.com/weaiforge/'],
         description: homeDescription,
       },
-      { '@type': 'WebSite', '@id': `${origin}/#website`, url: `${origin}/`, name: 'WeAIForge', publisher: org },
+      { '@type': 'WebSite', '@id': `${origin}/#website`, url: `${origin}/`, name: 'WeAIForge', alternateName: ['weaiforge', 'We AI Forge', 'WeAI Forge', 'weaiforge.com'], publisher: org },
       {
         '@type': 'ProfessionalService',
         '@id': `${origin}/#service`,
@@ -158,7 +159,7 @@ export const routes = [
     props: { page: 'terms' },
     legal: true,
     title: 'Terms of Service — WeAIForge',
-    description: 'The terms that govern use of weaiforge.com. Client work is covered by a separate written agreement.',
+    description: 'Terms governing use of the WeAIForge website, weaiforge.com. Client work is covered by a separate written agreement.',
     lastmod: '2026-10-21',
     priority: '0.3',
   },
@@ -188,23 +189,22 @@ export function headFor(route) {
     `<meta name="robots" content="${route.legal ? 'index, follow' : 'index, follow, max-image-preview:large, max-snippet:-1'}" />`,
     `<link rel="canonical" href="${url}" />`,
   )
-  if (!route.legal) {
-    lines.push(
-      '<meta property="og:type" content="website" />',
-      '<meta property="og:site_name" content="WeAIForge" />',
-      `<meta property="og:title" content="${title}" />`,
-      `<meta property="og:description" content="${description}" />`,
-      `<meta property="og:url" content="${url}" />`,
-      `<meta property="og:image" content="${origin}/og-image.png" />`,
-      '<meta property="og:image:width" content="1200" />',
-      '<meta property="og:image:height" content="630" />',
-      '<meta property="og:image:alt" content="WeAIForge — forward-deployed engineers" />',
-      '<meta name="twitter:card" content="summary_large_image" />',
-      `<meta name="twitter:title" content="${title}" />`,
-      `<meta name="twitter:description" content="${description}" />`,
-      `<meta name="twitter:image" content="${origin}/og-image.png" />`,
-    )
-  }
+  // Every page, legal ones included, gets link-preview tags.
+  lines.push(
+    '<meta property="og:type" content="website" />',
+    '<meta property="og:site_name" content="WeAIForge" />',
+    `<meta property="og:title" content="${title}" />`,
+    `<meta property="og:description" content="${description}" />`,
+    `<meta property="og:url" content="${url}" />`,
+    `<meta property="og:image" content="${origin}/og-image.png" />`,
+    '<meta property="og:image:width" content="1200" />',
+    '<meta property="og:image:height" content="630" />',
+    '<meta property="og:image:alt" content="WeAIForge — forward-deployed engineers" />',
+    '<meta name="twitter:card" content="summary_large_image" />',
+    `<meta name="twitter:title" content="${title}" />`,
+    `<meta name="twitter:description" content="${description}" />`,
+    `<meta name="twitter:image" content="${origin}/og-image.png" />`,
+  )
   if (route.schema) {
     const json = JSON.stringify({ '@context': 'https://schema.org', '@graph': route.schema(route) }, null, 2)
     lines.push(`<script type="application/ld+json">\n${json.replace(/</g, '\\u003c')}\n</script>`)
