@@ -21,7 +21,7 @@ export function createContactHandler({ env = process.env, send = fetch } = {}) {
     // Reject bot submissions without forwarding them or claiming delivery.
     if (body.website) return res.status(400).json({ error: 'Invalid request' })
     const { name, email, interest, message } = body
-    const interests = ['Discovery and prototype', 'Workflow development', 'Embedded AI engineering']
+    const interests = ['Forward-deployed engineering', 'Discovery and prototype', 'Workflow development', 'Embedded AI engineering']
     if (typeof name !== 'string' || !name.trim() || name.length > 100 || /[\r\n]/.test(name) ||
         typeof email !== 'string' || email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ||
         !interests.includes(interest) || typeof message !== 'string' || message.trim().length < 10 || message.length > 5000) {

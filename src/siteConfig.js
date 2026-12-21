@@ -4,7 +4,7 @@
 export const siteConfig = {
   brand: 'weaiforge',
   // One-line positioning used in a few meta spots.
-  tagline: 'Agentic AI & forward-deployed engineering',
+  tagline: 'Forward-deployed engineers building software with companies and developing products of our own.',
 
   contactEmail: 'info@weaiforge.com',
   // Set to your real Calendly event URL to enable on-site scheduling.
@@ -20,7 +20,14 @@ export const siteConfig = {
     ),
 
   // Standalone service pages (own URL, own search ranking).
-  pages: [{ label: 'AI Agents', href: '/ai-agents' }],
+  pages: [
+    { label: 'Our work', href: '/work' },
+    { label: 'Forward-deployed engineering', href: '/forward-deployed-engineering' },
+    { label: 'AI workflows', href: '/ai-agents' },
+    { label: 'Insights', href: '/insights' },
+    { label: 'Our products', href: '/#products' },
+    { label: 'Contact', href: '/contact' },
+  ],
 
   legal: [
     { label: 'Privacy Policy', href: '/privacy' },
@@ -33,11 +40,12 @@ export const siteConfig = {
     { label: 'Instagram', href: 'https://www.instagram.com/weaiforge/' },
   ],
 
+  // Primary navigation. Only link pages with useful content: About joins this
+  // list once /about exists, and Products once there is enough to explore.
   nav: [
-    { label: 'Solutions', href: '#solutions' },
-    { label: 'Process', href: '#process' },
-    { label: 'Work', href: '#work' },
-    { label: 'About', href: '#about' },
-    { label: 'Contact', href: '#contact' },
+    { label: 'Our work', href: '/work' },
+    { label: 'Services', href: '/#services' },
+    { label: 'Insights', href: '/insights' },
   ],
+  cta: { label: 'Work with us', href: '/contact' },
 }

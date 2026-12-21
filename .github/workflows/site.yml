@@ -15,8 +15,8 @@ on:
       - "vite.config.js"
       - "infra/modules/static-site/functions/**"
       - "infra/scripts/check-csp.mjs"
-      - "scripts/prerender.mjs"
-      - "scripts/check-seo.mjs"
+      - "scripts/**"
+      - "tests/**"
       - ".github/workflows/site.yml"
   push:
     branches: [main]
@@ -54,11 +54,15 @@ jobs:
       - run: npm ci
       - name: Audit dependencies (high and critical)
         run: npm audit --audit-level=high --omit=dev
+      - name: Unit-test the site (project logic, contact handler)
+        run: npm test
       - name: Unit-test the CloudFront Functions
         run: node --test "infra/modules/static-site/functions/*.test.mjs"
       - run: npm run build
       - name: Check the build against the edge CSP
         run: node infra/scripts/check-csp.mjs dist
+      # Both checks walk dist/ recursively: nested routes from src/routes.js
+      # (e.g. /work/customer-operations) are built to dist/work/*.html.
       - name: Check search-engine basics (content, canonicals, sitemap)
         run: node scripts/check-seo.mjs dist
       - name: Upload build

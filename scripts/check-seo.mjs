@@ -5,14 +5,18 @@
 //
 //   node scripts/check-seo.mjs [dist]      (run after `npm run build`)
 import { readdirSync, readFileSync } from 'node:fs'
-import { join } from 'node:path'
+import { join, sep } from 'node:path'
 
 const dist = process.argv[2] ?? 'dist'
 const origin = 'https://weaiforge.com'
 const problems = []
 const fail = (page, msg) => problems.push(`${page}: ${msg}`)
 
-const pages = readdirSync(dist).filter((f) => f.endsWith('.html'))
+// Pages are written at their clean URL's path: /work/x lives in work/x.html.
+const pages = readdirSync(dist, { recursive: true })
+  .map((f) => f.split(sep).join('/'))
+  .filter((f) => f.endsWith('.html'))
+  .sort()
 const urlFor = (file) => (file === 'index.html' ? `${origin}/` : `${origin}/${file.replace(/\.html$/, '')}`)
 const meta = (html, re) => html.match(re)?.[1]?.trim()
 

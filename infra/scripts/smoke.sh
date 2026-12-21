@@ -12,7 +12,7 @@ fail=0
 check() { if eval "$2"; then echo "ok   $1"; else echo "FAIL $1"; fail=1; fi; }
 
 echo "# Pages return 200"
-for path in / /ai-agents /forward-deployed-engineering /privacy /terms; do
+for path in / /work /work/customer-operations /insights /insights/edits-clear-approval /contact /ai-agents /forward-deployed-engineering /privacy /terms; do
   code=$(curl -fsS -o /dev/null -w '%{http_code}' "$base$path" || true)
   check "GET $path -> $code" "[ '$code' = '200' ]"
 done

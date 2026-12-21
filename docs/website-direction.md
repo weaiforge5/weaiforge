@@ -1,42 +1,53 @@
 # WeAIForge website direction
 
-## Purpose and audience
-Help founders and business teams recognise a manual workflow worth improving and start a scoped conversation. WeAIForge is presented as a focused AI engineering studio.
+## Positioning
 
-## Primary offer
-Start with one workflow: discovery, a working prototype using agreed sample data, feasibility findings, and a separately scoped production proposal. Timeline and fee are agreed after an initial conversation; no invented price or delivery guarantee.
+We’re forward-deployed engineers. We work remotely with companies worldwide to build and ship software alongside their teams. We’re also developing products of our own.
 
-## Homepage sequence
-1. Operations-focused positioning, a concrete customer-request problem, and primary contact links.
-2. The starting engagement: deliverables, inputs, initial conversation, written scope and separate rollout decision.
-3. One interactive operations example with clear stage states and explicit approval.
-4. A business-led Jev section with a theme-aware workflow illustration and accurate proposed-integration disclosure.
-5. A factual implementation breakdown of the self-directed prototype, with limitations.
-6. Delivery practices, secondary embedded engineering, FAQs and contact.
+The main audience is a company deciding whether outside engineers can join its existing work. The homepage answers three questions early. What can we build together? How do you fit into my team? How do I reach you?
 
-## Visual decisions
-Preserve the logo, font families, accent palettes, and Light/Dark/System preferences. Use responsive gutters, left-aligned text, readable product content, and restrained section changes. Avoid slogan-heavy copy, decorative numbering, repeated arrow motifs, and multiple competing demonstrations. The screenshot slideshow, three-example dashboard, and equal-prominence service cards are retired from the active page.
+## What changed
 
-## Evidence and claims
-The demonstration uses fictional data, is browser-only, and sends nothing. Do not imply a live model, external integration, customer deployment, measured business result, or named expertise without evidence. Explain engineering decisions through the demo and concrete engagement terms.
+The [public homepage](https://weaiforge.com/) reviewed for this redesign led with customer requests, a workflow prototype and an order enquiry. Embedded engineering appeared further down. A visitor could reasonably conclude that WeAIForge primarily sold a customer support solution. The new opening states the working model and gives examples of software a company can ask for. The worldwide remote arrangement appears before the headline.
 
-## Service pages
-Keep existing URLs. The workflow-development page adds production scope: integrations, quality checks, action boundaries, and operation. The embedded-engineering page adds working arrangements, allocation, milestones, and handover. Both retain the common contact and starting offer.
+## Competitor and adjacent company review
 
-## Preferences and accessibility
-System appearance follows the OS unless explicitly overridden; accent is saved independently. Keep keyboard operation, visible focus, human approval, meaningful form labels, required-field validation, and responsive mobile stacking. Calendly loads on request; email enquiries open a draft for the visitor to send.
+The descriptions below reflect what each company presents on its own site. The evidence column identifies the kind of proof visitors see. Results reported by the firms were not independently audited.
 
-## Jev decision demonstration
-One compact workspace shows a customer request beside its proposed action, with a native scenario selector and subdued, clickable stage navigation. It opens at the draft stage so visitors see the outcome immediately. The three fictional scenarios are delayed delivery, missing tracking information, and refund requests. Each has a predefined route, policy, and draft; changing the scenario clears edits and approval.
+| Firm and source | Offer and framing | How a project works | Evidence shown | Visitor path |
+| --- | --- | --- | --- | --- |
+| [AWS Forward Deployed Engineering](https://aws.amazon.com/ai/forward-deployed-engineering/) | Put enterprise AI into operation in the customer's environment. | AWS specialists build alongside internal engineers and prepare them to operate the system. | An Oliver Wyman account plus detailed readiness and handover expectations. | Read fit criteria and FAQs, then contact an account team. |
+| [Nucleoo](https://www.nucleoo.com/success-stories/forward-deployed-engineering-fde-for-a-big-four-ai-innovation-projects/) | Help consulting teams decide which AI ideas deserve investment. | Embedded engineers test on real data, review viability and carry promising work into production. | An anonymized consulting engagement reports time to prototype and deployment counts. | A message link next to the case introduction, plus service navigation. |
+| [Deloitte](https://www.deloitte.com/us/en/what-we-do/case-studies/forward-deployed-engineers-turn-what-ifs-into-real-results.html) | Help a software vendor overcome customer migration difficulties. | An engineer and designer worked directly with a customer and iterated on user feedback. | A detailed account of matching legacy items and routing ambiguous cases for review. | Follow a single business problem into a solution, then visit the FDE practice or contact page. |
+| [Tribe AI](https://www.tribe.ai/) | Enterprise AI delivery with an emphasis on adoption. | Embedded engineers identify opportunities, build in the client's systems and help staff use the result. | Practitioner writing, partner coverage and security credentials. | A short process overview with a conversation link at both ends. |
+| [thoughtbot](https://thoughtbot.com/) | Software design and development with help for existing teams. | Buyers can choose a design sprint, product development, team augmentation or fractional leadership. | CloseKnit Health case, open source work and a public playbook. | Browse by discipline or industry, read cases or start a conversation. |
+| [Atomic Object](https://atomicobject.com/) | Custom software organized by whether a buyer is starting, improving or modernizing a product. | A product partnership with options for new and existing systems. | Named projects including Cleveland Clinic and Quell, client logos and a working relationship video. | Choose the relevant product stage or describe a project directly. |
+| [ustwo](https://ustwo.com/) | Product design and engineering framed around ongoing use. | A multidisciplinary studio works with client organizations and their users. | RVO Health and Mavie examples, attributed testimonials and a dated survey. | Work and services are distinct paths, with separate AI and contact links. |
 
-A short decision strip states the chosen route. Supporting records, policy and the Jev explanation are collapsed under “Why this decision?”. There is one primary action at a time: inspect records, view the proposal, review, approve, or try again. Editing clears approval; empty actions cannot proceed. Completion requires explicit approval and performs no external action.
+## Decisions from the comparison
 
-The disclosure identifies a simulated concept with fictional data. Jev is not connected, and decisions and drafts are predefined. Do not add invented probabilities, performance results or partnership claims. A live integration would require server-side credentials, evaluation and enforced approval boundaries.
+- **Explain the relationship through everyday work.** AWS and Deloitte show who joins whom. WeAIForge can make remote delivery concrete through code review, user feedback, time zone overlap and release responsibilities.
+- **Give buyers recognizable entry points.** Atomic Object and thoughtbot organize work around choices a prospect can make. The homepage links to a product feature, an integration or an AI workflow. The client can also go straight to a conversation.
+- **Demonstrate judgment where it matters.** Unlike the firms with a published portfolio, WeAIForge currently has no public client material. The AI page lets a visitor compare a delayed order, a missing record and a refund request. Predefined outcomes demonstrate a review interaction only. Making that the homepage centerpiece would obscure the broader service.
+- **Keep independent product development visible and proportionate.** A sentence in the opening and a short section cover the confirmed status. There are no product names, release promises or signups. Jev is a third-party tool under consideration and is omitted from the public copy.
 
-## Jev visual section
-A dedicated section above the demo makes Jev visible through an original SVG workflow graphic, not a vendor screenshot or implied live product. The visual uses the saved accent and light/dark tokens. Desktop uses a horizontal decision tree; mobile uses a separate vertical composition so labels stay readable. Text and figure align at their top edge, and all main sections share page gutters. The demo heading columns align at their top edge as well. Attribution links to TypeSafe AI, and the copy clearly identifies the illustrated architecture and simulated demo.
+## Site map
 
-## Buyer-first refinement
-The first engagement appears before the technology explanation. No invented price, timeframe or project history is stated. The prototype breakdown describes implemented browser behaviour, not AI quality or production experience. It cannot replace a genuine deployment case study; future project evidence must come from actual work.
+| Page | Purpose | Next action |
+| --- | --- | --- |
+| [Home](http://127.0.0.1:4273/) | Remote worldwide positioning, services, working practices, independent product status, FAQ and contact | Discuss a project or explore services |
+| [Forward-deployed engineering](http://127.0.0.1:4273/forward-deployed-engineering) | Examples of software and integrations, reviews, access and handover | Discuss the project or explore AI workflows |
+| [AI workflows](http://127.0.0.1:4273/ai-agents) | Where models fit, evaluation, permissions, operating responsibilities and a fictional example | Try the concept or discuss the project |
+| [Privacy](http://127.0.0.1:4273/privacy) and [terms](http://127.0.0.1:4273/terms) | Existing legal text with shared navigation | Return to services or contact |
 
-Default contact options are scheduling and direct email. A direct-send form and Vercel email endpoint are prepared but disabled until hosting environment settings, provider credentials, rate limits and privacy disclosures are configured. The UI never claims an enquiry was sent after merely opening an email application. See README for setup and mocked tests.
+## Visual direction and delivery
+
+The existing W symbol anchors the revised wordmark. Graphite type, warm white, bright orange, locally served DM Sans and a small set of line illustrations give the pages a consistent visual identity. The exploded assembly is decorative brand artwork. The control moves layers only on request and respects reduced motion. Appearance and accent preferences are in the footer.
+
+Contact offers direct email and a discovery call. Calendly loads only on request. The optional form remains disabled by default. Page titles, descriptions, social preview and structured data match the service focus.
+
+[Read the website copy](website-copy.md) · [Desktop preview](preview/desktop.png) · [Mobile preview](preview/mobile.png)
+
+## Before publication
+
+The privacy text names Vercel in one paragraph and AWS in another. It also describes requests to Google Fonts, while this version serves DM Sans locally. Confirm which providers handle visitor requests and logging before updating that text. No product information is needed to use the current copy.

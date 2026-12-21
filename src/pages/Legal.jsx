@@ -1,5 +1,4 @@
 import { siteConfig } from '../siteConfig'
-import PageShell from '../components/PageShell'
 
 const email = siteConfig.contactEmail
 
@@ -107,9 +106,8 @@ const PAGES = {
 export default function Legal({ page }) {
   const doc = PAGES[page]
   return (
-    <PageShell>
-      <main className="container legal">
-        <p className="eyebrow">Legal</p>
+      <main id="main" className="wrap block legal">
+        <p className="label">Legal</p>
         <h1 className="legal__title">{doc.title}</h1>
         <p className="legal__meta">Last updated: {siteConfig.legalUpdated}</p>
         <p className="legal__intro">{doc.intro}</p>
@@ -123,6 +121,5 @@ export default function Legal({ page }) {
           </section>
         ))}
       </main>
-    </PageShell>
   )
 }

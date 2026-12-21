@@ -1,6 +1,6 @@
 # WeAIForge
 
-Focused company website for custom AI workflows and engineering, built with React and Vite. The demonstration needs no live model. Optional server-side enquiry delivery is prepared but disabled by default.
+Company website for remote forward-deployed engineering and independent products in development, built with React and Vite. The demonstration needs no live model. Optional server-side enquiry delivery is prepared but disabled by default.
 
 ## Development
 
@@ -26,20 +26,22 @@ fixed.
 
 ## Pages
 
-- `/` — offer, one interactive demonstration, prototype engagement, working practices, FAQ, and contact.
-- `/ai-agents` — workflow development, with specific production-scope details.
+- `/` — services, working practices, products in development, FAQ and contact.
+- `/ai-agents` — AI workflows, evaluation, operating responsibilities and an interactive concept.
 - `/forward-deployed-engineering` — embedded engineering, with working arrangements, delivery, and handover details.
 - `/privacy` and `/terms` — legal information.
 
-The content and design brief is in `docs/website-direction.md`.
+See the [market review and design brief](docs/website-direction.md) and [website copy](docs/website-copy.md).
 
 ## Editing
 
 - `src/App.jsx`: company positioning, engagement, service details, FAQ, and enquiry form.
+- `src/components/Assembly.jsx`: interactive homepage illustration.
+- `src/components/PageShell.jsx`: navigation, footer and shared brand mark.
 - `src/components/OperationsShowcase.jsx`: the single fictional order-enquiry demonstration.
 - `src/components/CalendlyBooking.jsx`: opt-in scheduler, shown within contact.
 - `src/components/ThemeSwitcher.jsx` and `src/theme.js`: Light/Dark/System preference and independent accent selection.
-- `src/styles/forge.css`: active layouts using the original theme tokens and logo.
+- `src/styles/forge.css` and `src/styles/demo.css`: site layouts and the AI demonstration.
 - `src/siteConfig.js`: contact details and legal date.
 - HTML entry points: page-specific SEO metadata and pre-paint appearance initialization.
 

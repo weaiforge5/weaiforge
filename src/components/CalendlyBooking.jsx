@@ -20,8 +20,8 @@ export default function CalendlyBooking({ compact = false }) {
     <section id="book" className={`booking-section ${compact ? 'booking-compact' : ''}`} aria-labelledby="booking-title">
       <div>
         {!compact && <p className="eyebrow">LET’S FIND A TIME</p>}
-        <h2 id="booking-title">{compact ? 'Prefer a call?' : 'Book a discovery call.'}</h2>
-        <p>We’ll discuss the current process, available data, and what a useful prototype could test.</p>
+        <h3 id="booking-title">Book a discovery call</h3>
+        <p>We’ll talk through the project, your current setup and how we could work together.</p>
       </div>
       {opened ? (
         <div className="booking-calendar">
@@ -30,9 +30,9 @@ export default function CalendlyBooking({ compact = false }) {
         </div>
       ) : (
         <div className="booking-launch">
-          <button type="button" className="button primary" onClick={() => setOpened(true)}>Choose a time <span aria-hidden="true">↗</span></button>
-          <p className="form-note">Loads Calendly’s scheduling calendar. Booking details are handled by Calendly.</p>
-          <a className="text-link" href={url.toString()} target="_blank" rel="noopener noreferrer">Or open Calendly in a new tab ↗</a>
+          <button type="button" className="button primary" onClick={() => setOpened(true)}>Choose a time</button>
+          <p className="form-note">Opens Calendly on this page.</p>
+          <a className="text-link" href={url.toString()} target="_blank" rel="noopener noreferrer">Open Calendly in a new tab ↗</a>
         </div>
       )}
     </section>

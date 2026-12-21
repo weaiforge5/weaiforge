@@ -6,7 +6,7 @@
 //   node infra/scripts/check-csp.mjs [dist]
 import { createHash } from 'node:crypto'
 import { readdirSync, readFileSync } from 'node:fs'
-import { join } from 'node:path'
+import { join, sep } from 'node:path'
 import { loadHandler } from '../modules/static-site/functions/load-function.mjs'
 
 const dist = process.argv[2] ?? 'dist'
@@ -19,7 +19,10 @@ const directives = Object.fromEntries(
 const allowed = (directive) => directives[directive] ?? directives['default-src'] ?? []
 
 const problems = []
-const pages = readdirSync(dist).filter((f) => f.endsWith('.html'))
+// Recursive: nested routes such as /work/x are built to work/x.html.
+const pages = readdirSync(dist, { recursive: true })
+  .map((f) => f.split(sep).join('/'))
+  .filter((f) => f.endsWith('.html'))
 
 for (const page of pages) {
   // CI builds on Linux (LF); normalise so a Windows CRLF checkout hashes the same.
