@@ -5,14 +5,16 @@ const email = siteConfig.contactEmail
 const PAGES = {
   privacy: {
     title: 'Privacy Policy',
+    updated: 'December 20, 2026',
     intro: `This policy explains what ${siteConfig.brand} ("we", "us") collects when you visit weaiforge.com or contact us, and how we use it.`,
     sections: [
       {
         h: 'Information we collect',
         body: [
           'Information you send us. If you email us or book a discovery call, we receive your email address and whatever you choose to share, such as your name, company and a description of your project.',
-          'Technical data. Our hosting provider (Vercel) automatically logs standard request data such as IP address, browser type and pages requested, to deliver and secure the site.',
-          'Interactive demonstration. The workflow simulation uses synthetic data and runs in your browser. It does not connect to external business systems.',
+          'Technical data. Our hosting provider, Amazon Web Services, processes standard request data such as IP address, browser type and pages requested in order to deliver and secure the site. These requests may also be recorded in access logs that we control.',
+          'Display preferences. If you choose a colour mode or theme, the choice is saved in your browser’s local storage so the site remembers it. It stays on your device and is not sent to us.',
+          'Interactive projects. The projects in Our work use fictional sample data and run entirely in your browser. What you type or change in them is not sent to us, is not stored after you leave the page and does not connect to any business system.',
         ],
       },
       {
@@ -30,7 +32,7 @@ const PAGES = {
       {
         h: 'Third-party services',
         body: [
-          'The site is hosted on Amazon Web Services (S3 and CloudFront). Fonts are loaded from Google Fonts, which means your browser requests them from Google and Google may receive your IP address. When you choose to load the booking calendar, your browser connects to Calendly. Calendly processes scheduling details you submit through its calendar. Email is handled by our email provider. These providers process data under their own privacy policies.',
+          'The site is hosted on Amazon Web Services (S3 and CloudFront). Fonts are served from our own domain, so loading the site makes no requests to third-party font services. When you choose to load the booking calendar, your browser connects to Calendly. Calendly processes scheduling details you submit through its calendar. Email is handled by our email provider. These providers process data under their own privacy policies.',
         ],
       },
       {
@@ -55,6 +57,7 @@ const PAGES = {
   },
   terms: {
     title: 'Terms of Service',
+    updated: siteConfig.legalUpdated,
     intro: `These terms govern your use of weaiforge.com. By using the site you agree to them. Work we do for clients is covered by a separate written agreement.`,
     sections: [
       {
@@ -109,7 +112,7 @@ export default function Legal({ page }) {
       <main id="main" className="wrap block legal">
         <p className="label">Legal</p>
         <h1 className="legal__title">{doc.title}</h1>
-        <p className="legal__meta">Last updated: {siteConfig.legalUpdated}</p>
+        <p className="legal__meta">Last updated: {doc.updated}</p>
         <p className="legal__intro">{doc.intro}</p>
 
         {doc.sections.map((s) => (

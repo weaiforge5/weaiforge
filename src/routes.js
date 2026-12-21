@@ -150,7 +150,7 @@ export const routes = [
     legal: true,
     title: 'Privacy Policy — WeAIForge',
     description: 'How WeAIForge handles personal information collected through weaiforge.com.',
-    lastmod: '2026-10-21',
+    lastmod: '2026-12-20',
     priority: '0.3',
   },
   {
